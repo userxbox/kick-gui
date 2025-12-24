@@ -1,10 +1,12 @@
 -- unkown
 local player = game.Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
 
 -- nothing
 local screenGui = Instance.new("ScreenGui")
 screenGui.Name = "QuickKickGUI"
-screenGui.Parent = player:WaitForChild("PlayerGui")
+screenGui.ResetOnSpawn = false
+screenGui.Parent = playerGui
 
 local frame = Instance.new("Frame")
 frame.Size = UDim2.new(0, 120, 0, 60)
