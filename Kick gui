@@ -1,0 +1,31 @@
+-- unkown
+local player = game.Players.LocalPlayer
+
+-- nothing
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "QuickKickGUI"
+screenGui.Parent = player:WaitForChild("PlayerGui")
+
+local frame = Instance.new("Frame")
+frame.Size = UDim2.new(0, 120, 0, 60)
+frame.Position = UDim2.new(0, 20, 0, 20)
+frame.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+frame.BorderSizePixel = 2
+frame.BorderColor3 = Color3.fromRGB(255, 0, 0)
+frame.Parent = screenGui
+
+local kickButton = Instance.new("TextButton")
+kickButton.Size = UDim2.new(1, -10, 1, -10)
+kickButton.Position = UDim2.new(0, 5, 0, 5)
+kickButton.Text = "KICK"
+kickButton.Font = Enum.Font.SourceSansBold
+kickButton.TextSize = 18
+kickButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+kickButton.BackgroundColor3 = Color3.fromRGB(220, 0, 0)
+kickButton.Parent = frame
+
+-- nothing
+kickButton.MouseButton1Click:Connect(function()
+    -- nothing
+    player:Kick("kicked!")
+end)
